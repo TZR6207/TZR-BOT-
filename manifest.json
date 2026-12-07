@@ -1,0 +1,8 @@
+{
+  "main.cpython-313-aarch64-linux-android.so": "e15737ebf4a75dffcf96ed852181c1b192d33b7de70090241b4c921e829eab60",
+  "message_ids.cpython-313-aarch64-linux-android.so": "1056170833d483c300382087ac6136d3e685a4b3e31d26316bc749ac4d394861",
+  "CHINNUFF_pb2.cpython-313-aarch64-linux-android.so": "326b5bd827c59f63d5b9fccc2f0cce9a79f808df7dc9d67e886b0f116887bc7a",
+  "StartMatch_pb2.cpython-313-aarch64-linux-android.so": "e5af8692eebe30be31f86c14a25228318dd27edda708502844337fa167291ece",
+  "infoClan_pb2.cpython-313-aarch64-linux-android.so": "c5ffccce1a988aa1a3b366a4393496786b270767c97eeea09f831fb7703fd9fc",
+  "reqClan_pb2.cpython-313-aarch64-linux-android.so": "51d9669be334aac183997a63905c6c5b26fdae0cd139b8484b586acf88cb6c3e"
+}
